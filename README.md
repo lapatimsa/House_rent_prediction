@@ -50,7 +50,3 @@ It is adapted from the concepts of the *Codebasics Bengaluru Property Price Pred
    - R² Score
    - Mean Absolute Error (MAE)
    - Mean Squared Error (MSE)
-
-
-   git clone https://github.com/yourusername/house-rent-prediction.git
-   cd house-rent-prediction
