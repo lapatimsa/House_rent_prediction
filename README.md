@@ -12,7 +12,7 @@ It is adapted from the concepts of the *Codebasics Bengaluru Property Price Pred
 ---
 
 ## 📂 Dataset
-- **Source:** [Kaggle - House Rent Prediction](https://www.kaggle.com/datasets/souravbanerjee/house-rent-prediction-dataset)
+- **Source:** [Kaggle - House Rent Prediction](https://www.kaggle.com/datasets/iamsouravbanerjee/house-rent-prediction-dataset)
 - **Features:**
   - `BHK` – Number of Bedrooms
   - `Size` – Area in square feet
